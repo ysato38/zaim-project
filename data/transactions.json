@@ -1,0 +1,57 @@
+[
+  {
+    "id": "5d2aaa0c-9a57-4158-95a7-9436e279f2b7",
+    "date": "2025-11-01",
+    "amount": 12222,
+    "category": "売上",
+    "type": "ラボ",
+    "description": "2",
+    "debitAccount": "売掛金",
+    "creditAccount": "売上",
+    "createdAt": "2025-11-19T14:00:44.532Z"
+  },
+  {
+    "id": "e66ed223-42b7-4850-8da0-dde2b13ef41c",
+    "date": "2025-11-01",
+    "amount": 122222,
+    "category": "売上",
+    "type": "ラボ",
+    "description": "212212",
+    "debitAccount": "売掛金",
+    "creditAccount": "売上",
+    "createdAt": "2025-11-19T14:00:51.547Z"
+  },
+  {
+    "id": "66b458f5-18c8-4c9f-95a4-e57f631159e1",
+    "date": "2025-11-01",
+    "amount": 8000000,
+    "category": "原価",
+    "type": "SES",
+    "description": "佐藤佐藤",
+    "debitAccount": "原価",
+    "creditAccount": "買掛金",
+    "createdAt": "2025-11-19T14:02:22.337Z"
+  },
+  {
+    "id": "53c5f316-a467-45e4-b39d-38073407d7a1",
+    "date": "2025-11-05",
+    "amount": 7,
+    "category": "売上",
+    "type": "ラボ",
+    "description": "",
+    "debitAccount": "売掛金",
+    "creditAccount": "売上",
+    "createdAt": "2025-11-19T14:23:33.472Z"
+  },
+  {
+    "id": "9b9d184c-b88c-4a81-afbf-cd837a973e92",
+    "date": "2025-11-01",
+    "amount": 2000000,
+    "category": "売上",
+    "type": "その他",
+    "description": "謎収入",
+    "debitAccount": "売掛金",
+    "creditAccount": "売上",
+    "createdAt": "2025-11-19T14:29:18.331Z"
+  }
+]
